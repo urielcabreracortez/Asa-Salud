@@ -20,6 +20,8 @@ class TimePickerFragment(val listener: (String) -> Unit): DialogFragment(), Time
     }
 
     override fun onTimeSet(view: TimePicker?, hourOfDay: Int, minute: Int) {
-        listener ("$hourOfDay:$minute")
+        val horaFormateada = String.format("%02d", hourOfDay)
+        val minutoFormateado = String.format("%02d", minute)
+        listener ("$horaFormateada:$minutoFormateado")
     }
 }

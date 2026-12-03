@@ -127,21 +127,27 @@ fun actualizarTarea(cita : Cita){
         timePicker.show(supportFragmentManager, "time")
     }
    private fun TiempoSeleccionado(time:String){
-       edtHora?.setText("$time")
+
+       edtHora?.setText("${time}")
    }
     fun calendario(v:View?) {
         val selectedCalendar = Calendar.getInstance()
         val year = selectedCalendar.get(Calendar.YEAR)
-        val month = selectedCalendar.get(Calendar.MONTH)
-        val day = selectedCalendar.get(Calendar.DAY_OF_MONTH)
+        var month = selectedCalendar.get(Calendar.MONTH)
+        var day = selectedCalendar.get(Calendar.DAY_OF_MONTH)
+
 
         //fecha = "${day}-${month+1}-${year}"
 
         val listener = android.app.DatePickerDialog.OnDateSetListener{ view: DatePicker?, year: Int, month: Int, dayOfMonth: Int ->
-            if(month == 1 || month <= 9)
-            edtFecha?.setText("${dayOfMonth}-0${month+1}-${year}")
-            else
-                edtFecha?.setText("${dayOfMonth}-${month+1}-${year}")
+            val mesFormateado = String.format("%02d", month + 1)
+            val diaFormateado = String.format("%02d", dayOfMonth)
+
+            edtFecha?.setText("${diaFormateado}-${mesFormateado}-${year}")
+
+            println("bandera la fecha seleccionada: ${edtFecha?.text.toString()}")
+
+
         }
 
         android.app.DatePickerDialog(this@CalendarioCitas, listener, year, month, day).show()
