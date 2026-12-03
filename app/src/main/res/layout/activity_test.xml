@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <android.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="82dp"
+        android:background="@color/colorPrimary"
+        android:elevation="@dimen/cardview_default_elevation"
+        android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar"
+        android:title="Registros de Presión Arterial"
+        android:titleTextColor="@color/blanco" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="118dp"
+        android:layout_marginBottom="10dp"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/imgUser"
+            android:layout_width="72dp"
+            android:layout_height="69dp"
+            android:layout_gravity="center"
+            android:background="@drawable/usuario"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+
+        <EditText
+            android:id="@+id/edtUserId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+
+
+            android:layout_marginBottom="15dp"
+            android:layout_weight="1"
+            android:background="@drawable/edt_style"
+            android:drawablePadding="10dp"
+            android:ems="10"
+
+            android:hint="Usuario ID"
+            android:textAlignment="center"
+            android:inputType="text"
+            android:minHeight="48dp" />
+
+
+
+        <TextView
+            android:layout_width="331dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:text="Ingresa la Fecha de Registro"
+            android:textAlignment="center"
+            android:textColor="@color/verde"
+            android:textSize="18sp" />
+
+        <EditText
+            android:id="@+id/edtFecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/edt_style"
+            android:clickable="true"
+            android:drawablePadding="10dp"
+            android:ems="10"
+            android:focusable="false"
+            android:hint="dd:mm:aaaa"
+            android:inputType="date"
+            android:maxLines="1"
+            android:minHeight="48dp"
+            android:onClick="calendario"
+            android:textAlignment="center"
+            android:textSize="25dp" />
+
+        <TextView
+            android:layout_width="331dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:text="Niveles de Presión Arterial"
+            android:textAlignment="center"
+            android:textColor="@color/verde"
+            android:textSize="20sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:orientation="horizontal"
+            android:textAlignment="center">
+
+            <EditText
+                android:id="@+id/edtSistolica"
+                android:layout_width="match_parent"
+                android:layout_height="41dp"
+                android:layout_weight="1"
+                android:background="@drawable/edt_style"
+
+                android:hint="Sistolica mmHg"
+                android:inputType="number"
+                android:minHeight="48dp"
+                android:textAlignment="center" />
+
+            <EditText
+                android:id="@+id/edtDiastolica"
+                android:layout_width="match_parent"
+                android:layout_height="41dp"
+                android:layout_weight="1"
+                android:background="@drawable/edt_style"
+
+                android:hint="Diastolica mmHg"
+                android:inputType="number"
+                android:minHeight="48dp"
+                android:textAlignment="center" />
+
+
+        </LinearLayout>
+        <EditText
+            android:id="@+id/edtHora"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/edt_style"
+
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:hint="Hora hh:mm"
+            android:inputType="textAutoComplete"
+            android:minHeight="48dp"
+            android:textAlignment="center" />
+
+        <ImageView
+            android:id="@+id/imgCel"
+            android:layout_width="68dp"
+            android:layout_height="55dp"
+            android:layout_gravity="center"
+            android:background="@drawable/nivel_azucar"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+
+
+        <TextView
+            android:id="@+id/txtGlucosa"
+            android:layout_width="231dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textAlignment="center"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+
+
+
+
+
+            <TextView
+                android:id="@+id/txtTips"
+                android:layout_width="331dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginBottom="10dp"
+                android:text="Tips para medir mejor tu presión arterial"
+                android:textColor="@color/verde"
+                android:textSize="18sp" />
+
+            <ImageView
+                android:layout_width="95dp"
+                android:layout_height="81dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bombilla"
+                android:textColor="@color/verde"
+                android:textSize="25sp" />
+
+            <TextView
+                android:id="@+id/txtSabias"
+                android:layout_width="331dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginBottom="10dp"
+                android:text="¿ Sabías que ? "
+                android:textAlignment="center"
+                android:textColor="@color/verde"
+                android:textSize="18sp" />
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="189dp"
+            android:layout_height="53dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="@color/colorPrimary"
+            android:text="Registrar"
+            android:textColor="@color/blanco"
+            android:textSize="18sp" />
+
+
+        </LinearLayout>
+
+
+    </ScrollView>
+
+</LinearLayout>

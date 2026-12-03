@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+              ///parent="android:Theme.Material.Light.NoActionBar"
+    <style name="Theme.Asa_Salud" parent="Theme.MaterialComponents.Light.NoActionBar" />
+    <style name="AlertDialogCustom" parent="@android:style/Theme.Material.Dialog">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:headerDividersEnabled">true</item>
+        <item name="android:background">@android:color/holo_blue_light</item>
+    </style>
+</resources>

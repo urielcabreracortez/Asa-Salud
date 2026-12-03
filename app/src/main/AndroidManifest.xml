@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" >
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/icono_asa"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/icono_asa"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Asa_Salud"
+        tools:targetApi="31" >
+
+        <!--
+             TODO: Before you run your application, you need a Google Maps API key.
+
+             To get one, follow the directions here:
+
+                https://developers.google.com/maps/documentation/android-sdk/get-api-key
+
+             Once you have your API key (it starts with "AIza"), define a new property in your
+             project's local.properties file (e.g. MAPS_API_KEY=Aiza...), and replace the
+             "YOUR_API_KEY" string in this file with "${MAPS_API_KEY}".
+        -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="YOUR_API_KEY" />
+
+        <activity
+            android:name=".MapsActivity"
+            android:exported="true"
+            android:label="@string/title_activity_maps" />
+        <activity
+            android:name=".CalendarioCitas"
+            android:exported="false"
+            />
+        <activity
+            android:name=".RecuperarCuenta"
+            android:exported="false" />
+        <activity
+            android:name=".Registro"
+            android:exported="false" />
+        <activity
+            android:name=".RegistroSolicitantes"
+            android:exported="false" />
+        <activity
+            android:name=".Menu"
+            android:exported="false" />
+        <activity
+            android:name=".Principal"
+            android:exported="true" />
+        <activity
+            android:name=".Musica"
+            android:exported="false" />
+        <activity
+            android:name=".Biblioteca"
+            android:exported="false" />
+        <activity
+            android:name=".Storage"
+            android:exported="false" />
+        <activity
+            android:name=".Libros"
+            android:exported="false" />
+        <activity
+            android:name=".AgregarCancion"
+            android:exported="false" />
+        <activity
+            android:name=".DescargaLista"
+            android:exported="false" />
+        <activity
+            android:name=".SubMenuR"
+            android:exported="false" />
+        <activity
+            android:name=".Expediente"
+            android:exported="false" />
+        <activity
+            android:name=".InfoSolicitante"
+            android:exported="false" />
+        <activity
+            android:name=".SaludEmocional"
+            android:exported="false" />
+        <activity
+            android:name=".Directorio"
+            android:exported="false" />
+        <activity
+            android:name=".SesionSolicitante"
+            android:exported="false" />
+        <activity
+            android:name=".MenuSolicitante"
+            android:exported="false" />
+        <activity
+            android:name=".TestSolicitante"
+            android:exported="false" />
+        <activity
+            android:name=".ControlAgenda"
+            android:exported="false" />
+        <activity
+            android:name=".CitasPendientes"
+            android:exported="false" />
+        <activity
+            android:name=".PendientesApoyador"
+            android:exported="false" />
+        <activity
+            android:name=".Recomendaciones"
+            android:exported="false" />
+        <activity
+            android:name=".RecomendacionExt"
+            android:exported="false" />
+        <activity
+            android:name=".BuscarRecomendaciones"
+            android:exported="false" />
+        <activity
+            android:name=".BuscarRecomendacionesP"
+            android:exported="false" />
+        <activity
+            android:name=".BibliotecaRecomendaciones"
+            android:exported="false" />
+        <activity
+            android:name=".BibliotecaRecomendacionesP"
+            android:exported="false" />
+        <activity
+            android:name=".AgendaCitas"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Asa_Salud"
+            tools:ignore="IntentFilterExportedReceiver" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

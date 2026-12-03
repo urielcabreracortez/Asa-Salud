@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <item
+        android:id="@+id/action_salud_bienestar"
+        android:title="Expediente"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/action_actividades"
+        android:title="Actividades"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/action_salud_emocional"
+        android:title="Salud Emocional"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/action_directorio"
+        android:title="Directorio"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/action_cerrar_sesion"
+        android:title="Cerrar Sesión"
+        app:showAsAction="never"/>
+
+</menu>

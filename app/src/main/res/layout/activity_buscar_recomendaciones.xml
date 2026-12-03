@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <android.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="82dp"
+        android:background="@color/colorPrimary"
+        android:elevation="@dimen/cardview_default_elevation"
+        android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar"
+        android:title="Búsqueda de Recomendaciones"
+        android:titleTextColor="@color/blanco" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="32dp"
+            android:text="Selecciona el Tipo de Búsqueda"
+            android:textAlignment="center"
+            android:textColor="@color/pastel_blue"/>
+
+        <RadioGroup
+            android:id="@+id/rdGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rd_nombre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre del Paciente" />
+
+            <RadioButton
+                android:id="@+id/rd_fecha"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fecha de Recomendación" />
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/edtNombrePaciente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:layout_marginBottom="15dp"
+            android:background="@drawable/edt_style"
+            android:drawablePadding="10dp"
+            android:ems="10"
+            android:hint="Nombre Completo"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textAlignment="center"
+            android:visibility="gone" />
+
+        <EditText
+            android:id="@+id/edtFecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:layout_marginBottom="15dp"
+            android:background="@drawable/edt_style"
+            android:drawablePadding="10dp"
+            android:ems="10"
+            android:hint="dd-mm-yyyy"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textAlignment="center"
+            android:visibility="gone"/>
+        <Button
+            android:id="@+id/btnContinuar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="@color/colorPrimary"
+            android:text="Continuar"
+            android:textColor="@color/blanco"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btnBuscar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="@color/colorPrimary"
+            android:text="Búsqueda"
+            android:textColor="@color/blanco"
+            android:visibility="gone"
+            android:textSize="18sp" />
+
+    </LinearLayout>
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvRecomendaciones"
+        android:layout_width="match_parent"
+        android:layout_height="314dp"
+        android:layout_margin="8dp"
+        android:padding="8dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:listitem="@layout/item_rv_busqueda_r" />
+
+</LinearLayout>

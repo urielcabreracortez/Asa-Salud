@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">Asa_Salud</string>
+    <string name="Usuario">Usuario</string>
+    <string name="Contraseña">Contraseña</string>
+    <string name="Ingresar">Ingresar\n</string>
+    <string name="Registrar">Registrar</string>
+    <string name="obtener_contraseña">obtener_contraseña</string>
+    <string name="NombreCompleto">NombreCompleto\n</string>
+
+
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="Reproductor">Reproductor</string>
+    <string name="up">up</string>
+    <string name="Actividades">Actividades</string>
+    <string name="salud_emocional">Salud Emocional\n</string>
+    <string name="Directorio">Directorio</string>
+    <string name="Menu_Principal">Menu Principal\n</string>
+    <string name="Nube">Nube\n</string>
+    <string name="Nube_Virtual">Nube Virtual\n</string>
+    <string name="Agregar_Canción">Agregar Canción\n</string>
+    <string name="Titulo_Canción">Titulo Canción\n</string>
+    <string name="Subir">Subir\n\n</string>
+    <string name="Biblioteca">Biblioteca</string>
+    <string name="Consultar">Consultar</string>
+    <string name="libro">Libro\n</string>
+    <string name="Agregar_Biblioteca">Agregar_Biblioteca\n</string>
+    <string name="Salud_Bienestar">Salud y Bienestar\n</string>
+    <string name="ASA_Salud">ASA Salud\n</string>
+    <string name="ID_Usuario">ID Usuario</string>
+    <string name="Expediente">Expediente</string>
+    <string name="Edad">Edad</string>
+    <string name="Telefono_Casa">Telefono/Casa</string>
+    <string name="Nombre_Completo">Nombre Completo</string>
+
+
+    <string-array name="categoria_array">
+
+        <item>Relajación</item>
+        <item>Meditación</item>
+        <item>Concentración</item>
+        <item>Clásicos</item>
+        <item>Reflexión</item>
+        <item>Yoga</item>
+
+    </string-array>
+    <string-array name="categoria_biblioteca">
+
+        <item>Libro</item>
+        <item>Audio</item>
+
+    </string-array>
+    <string-array name="categoria_enfermedad">
+        <item>Ninguna</item>
+        <item>Obesidad</item>
+        <item>Diabetes</item>
+        <item>Colesterol</item>
+        <item>Artritis</item>
+        <item>Depresión</item>
+        <item>Hipertensión Arterial</item>
+
+    </string-array>
+
+</resources>

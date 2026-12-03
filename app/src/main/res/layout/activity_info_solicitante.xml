@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <android.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="82dp"
+        android:background="@color/colorPrimary"
+        android:elevation="@dimen/cardview_default_elevation"
+        android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar"
+        android:title="Información de Contacto"
+        android:titleTextColor="@color/blanco" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="71dp"
+        android:layout_marginBottom="10dp"
+        android:orientation="horizontal">
+
+
+        <ImageView
+            android:id="@+id/imgUser"
+            android:layout_width="72dp"
+            android:layout_height="69dp"
+            android:layout_gravity="center"
+            android:background="@drawable/usuario"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+
+        <TextView
+            android:id="@+id/txtNombreUser"
+            android:layout_width="331dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="82dp"
+        android:layout_marginBottom="10dp"
+        android:orientation="horizontal">
+
+
+        <ImageView
+            android:id="@+id/imgEdad"
+            android:layout_width="72dp"
+            android:layout_height="69dp"
+            android:layout_gravity="center"
+            android:background="@drawable/pastel"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+
+        <EditText
+            android:id="@+id/edtEdad"
+            android:layout_width="match_parent"
+            android:layout_height="41dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:layout_gravity="center"
+
+
+            android:layout_weight="1"
+            android:background="@drawable/edt_style"
+            android:drawablePadding="10dp"
+            android:ems="10"
+
+            android:hint="@string/Edad"
+            android:inputType="number"
+            android:minHeight="48dp" />
+
+        <ImageView
+            android:id="@+id/imgGenero"
+            android:layout_width="72dp"
+            android:layout_height="69dp"
+            android:layout_gravity="center"
+            android:background="@drawable/igualdad"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+
+        <TextView
+            android:id="@+id/txtGenero"
+            android:layout_width="124dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="82dp"
+        android:layout_marginBottom="10dp"
+        android:orientation="horizontal">
+
+
+        <ImageView
+            android:id="@+id/imgCel"
+            android:layout_width="72dp"
+            android:layout_height="69dp"
+            android:layout_gravity="center"
+            android:background="@drawable/iphone"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+
+        <TextView
+            android:id="@+id/txtCel"
+            android:layout_width="124dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textColor="@color/verde"
+            android:textSize="15sp" />
+
+        <ImageView
+            android:id="@+id/imgTel"
+            android:layout_width="72dp"
+            android:layout_height="69dp"
+            android:layout_gravity="center"
+            android:background="@drawable/cel_casa"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+
+        <EditText
+            android:id="@+id/edtTel"
+            android:layout_width="match_parent"
+            android:layout_height="41dp"
+            android:layout_gravity="center"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+
+
+            android:layout_weight="1"
+            android:background="@drawable/edt_style"
+            android:drawablePadding="10dp"
+            android:ems="10"
+
+            android:hint="@string/Telefono_Casa"
+            android:inputType="number"
+            android:minHeight="48dp" />
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="71dp"
+        android:layout_marginBottom="10dp"
+        android:orientation="horizontal">
+
+
+        <ImageView
+            android:id="@+id/imgCorreo"
+            android:layout_width="72dp"
+            android:layout_height="69dp"
+            android:layout_gravity="center"
+            android:background="@drawable/gmail"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+
+        <TextView
+            android:id="@+id/txtCorreo"
+            android:layout_width="331dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="302dp"
+        android:layout_marginBottom="10dp"
+        android:orientation="vertical">
+
+
+        <ImageView
+            android:id="@+id/imgEnfermedad"
+            android:layout_width="95dp"
+            android:layout_height="81dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/cardiopatia"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+
+        <TextView
+            android:id="@+id/txtSintoma"
+            android:layout_width="331dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:textColor="@color/verde"
+            android:textSize="25sp" />
+
+        <Button
+            android:id="@+id/btnTest"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginLeft="100dp"
+
+            android:layout_marginRight="100dp"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="@color/colorPrimary"
+
+
+            android:text="Control de presión"
+            android:textColor="@color/blanco"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btnActualizar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginLeft="100dp"
+
+            android:layout_marginRight="100dp"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="@color/colorPrimary"
+
+            android:text="actualizar info"
+            android:textColor="@color/blanco"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btnMostrarInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginLeft="100dp"
+
+            android:layout_marginRight="100dp"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="@color/colorPrimary"
+            android:text="Mostrar info"
+            android:textColor="@color/blanco"
+            android:textSize="18sp" />
+    </LinearLayout>
+</LinearLayout>

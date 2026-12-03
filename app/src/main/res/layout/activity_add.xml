@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/icon_login"
+    android:orientation="vertical"
+    tools:context=".AgregarCancion">
+
+    <android.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="82dp"
+        android:background="@color/colorPrimary"
+        android:elevation="@dimen/cardview_default_elevation"
+        android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar"
+        android:title="@string/Agregar_Biblioteca"
+        android:titleTextColor="@color/blanco" />
+
+
+    <ImageView
+        android:id="@+id/btnSeleccionarArchivo"
+        android:layout_width="120dp"
+        android:layout_height="96dp"
+        android:layout_gravity="center"
+        android:background="@drawable/logo_archivo"
+       />
+
+    <TextView
+        android:id="@+id/textViewarchivo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Seleccionar Archivo"
+        android:textColor="@color/verde"
+        android:textSize="25sp" />
+
+
+    <EditText
+        android:id="@+id/txtTituloCancion"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginLeft="15dp"
+        android:layout_marginRight="15dp"
+
+
+        android:layout_marginBottom="20dp"
+
+        android:layout_weight="1"
+        android:background="@drawable/edt_style"
+        android:drawablePadding="10dp"
+        android:ems="10"
+
+
+        android:gravity="center"
+        android:hint="Titulo de Archivo"
+        android:inputType="textPersonName"
+        android:minHeight="48dp" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Seleccione una Biblioteca"
+        android:textColor="@color/verde"
+        android:textSize="25sp" />
+
+    <Spinner
+        android:id="@+id/spinner_biblioteca"
+        android:layout_width="261dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="40dp"
+        android:layout_weight="1"
+        android:background="@drawable/edt_style"
+        android:drawablePadding="10dp"
+        android:ems="10"
+        android:gravity="center"
+        android:minHeight="48dp"
+        android:textSize="10sp"></Spinner>
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Seleccione una Categoría"
+        android:textColor="@color/verde"
+        android:textSize="25sp" />
+
+    <Spinner
+        android:id="@+id/spinner_categoria"
+        android:layout_width="261dp"
+        android:layout_height="50dp"
+
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:layout_weight="1"
+        android:background="@drawable/edt_style"
+        android:drawablePadding="10dp"
+        android:ems="10"
+        android:minHeight="48dp"
+        android:textSize="15sp"></Spinner>
+
+    <Button
+        android:id="@+id/btnSubir"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginLeft="100dp"
+        android:layout_marginRight="100dp"
+        android:layout_marginBottom="100dp"
+        android:backgroundTint="@color/colorPrimary"
+        android:text="@string/Subir"
+
+        android:textColor="@color/blanco"
+
+
+        android:textSize="18sp" />
+
+
+</LinearLayout>

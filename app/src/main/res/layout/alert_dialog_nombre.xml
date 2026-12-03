@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <EditText
+        android:id="@+id/edtNombreA"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="15dp"
+        android:layout_marginRight="15dp"
+        android:layout_marginBottom="15dp"
+        android:background="@drawable/edt_style"
+        android:drawablePadding="10dp"
+        android:ems="10"
+
+        android:hint="@string/Nombre_Completo"
+        android:inputType="text"
+        android:minHeight="48dp" />
+    <EditText
+        android:id="@+id/edtUserA"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="15dp"
+        android:layout_marginRight="15dp"
+        android:layout_marginBottom="15dp"
+        android:background="@drawable/edt_style"
+        android:drawablePadding="10dp"
+        android:ems="10"
+        android:hint="UsuarioID"
+        android:inputType="text"
+        android:minHeight="48dp" />
+
+
+    <Button
+        android:id="@+id/btnAceptar"
+        android:layout_width="161dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginLeft="80dp"
+        android:layout_marginRight="80dp"
+        android:layout_marginBottom="25dp"
+        android:backgroundTint="@color/colorPrimary"
+        android:drawableRight="@drawable/ic_siguiente"
+        android:text="aceptar"
+        android:textColor="@color/blanco"
+        android:textSize="15sp" />
+
+
+
+
+
+
+
+</LinearLayout>

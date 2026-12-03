@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/headline4"
+            android:layout_width="149dp"
+            android:layout_height="42dp"
+            android:layout_marginTop="20dp"
+            android:background="@color/pastel_yellow"
+            android:fontFamily="arial"
+            android:textSize="15sp"
+            android:textAlignment="center"
+            app:layout_constraintEnd_toStartOf="@+id/headline3"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/headline2" />
+
+        <android.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="82dp"
+            android:background="@color/pastel_blue"
+            android:elevation="@dimen/cardview_default_elevation"
+            android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar"
+            android:title="Recomendaciones"
+            android:titleTextColor="@color/blanco"
+            tools:ignore="MissingConstraints" />
+
+        <TextView
+            android:id="@+id/child_scroll"
+            android:layout_width="127dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:fontFamily="arial"
+            android:text="Paciente"
+            android:textSize="15sp"
+            app:layout_constraintHorizontal_bias="0.007"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/headline4" />
+
+        <TextView
+            android:id="@+id/child_scroll4"
+            android:layout_width="273dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="420dp"
+            android:fontFamily="arial"
+            android:text="Recomendaciones"
+            android:textAlignment="center"
+            android:textSize="30sp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/child_scroll2"
+            android:layout_width="154dp"
+            android:layout_height="30dp"
+            android:layout_marginTop="92dp"
+            android:fontFamily="arial"
+            android:text="Fecha"
+            android:textAlignment="center"
+            android:textSize="15sp"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/headline"
+            android:layout_width="380dp"
+            android:layout_height="41dp"
+            android:layout_marginTop="12dp"
+            android:background="@color/pastel_yellow"
+            android:fontFamily="arial"
+            android:textSize="15sp"
+            android:textAlignment="center"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.001"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/child_scroll" />
+
+        <TextView
+            android:id="@+id/headline2"
+            android:layout_width="151dp"
+            android:layout_height="35dp"
+            android:layout_marginTop="92dp"
+            android:fontFamily="arial"
+            android:text="Recomendación No."
+            android:textAlignment="center"
+            android:textSize="15sp"
+            app:layout_constraintEnd_toStartOf="@+id/child_scroll2"
+            app:layout_constraintHorizontal_bias="0.004"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/headline3"
+            android:layout_width="149dp"
+            android:layout_height="42dp"
+            android:layout_marginTop="20dp"
+            android:background="@color/pastel_yellow"
+            android:fontFamily="arial"
+            android:textSize="25sp"
+            android:textAlignment="center"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/child_scroll2" />
+
+
+        <TextView
+            android:id="@+id/textEdad"
+            android:layout_width="108dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:fontFamily="arial"
+            android:text="Edad"
+            android:textAlignment="center"
+            android:textSize="15sp"
+            app:layout_constraintTop_toBottomOf="@+id/headline"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="1dp" />
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="108dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="132dp"
+            android:layout_marginTop="12dp"
+            android:fontFamily="arial"
+            android:text="Género"
+            android:textAlignment="center"
+            android:textSize="15sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/headline"
+            tools:ignore="MissingConstraints" />
+
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="108dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="260dp"
+            android:layout_marginTop="12dp"
+            android:fontFamily="arial"
+            android:text="Enfermedad"
+            android:textAlignment="center"
+            android:textSize="15sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/headline"
+            tools:ignore="MissingConstraints" />
+
+        <TextView
+            android:id="@+id/indicator_1"
+            android:layout_width="104dp"
+            android:layout_height="36dp"
+            android:layout_marginTop="376dp"
+            android:background="@color/pastel_yellow"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="4dp"
+            android:fontFamily="arial"
+            android:textSize="20sp"
+            android:textAlignment="center"/>
+
+        <TextView
+            android:id="@+id/txtGenero"
+            android:layout_width="104dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="136dp"
+            android:layout_marginTop="376dp"
+            android:background="@color/pastel_yellow"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/toolbar"
+            tools:ignore="MissingConstraints"
+            android:fontFamily="arial"
+            android:textSize="20sp"
+            android:textAlignment="center"/>
+
+        <TextView
+            android:id="@+id/txtEnfermedad"
+            android:layout_width="104dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="264dp"
+            android:layout_marginTop="376dp"
+            android:background="@color/pastel_yellow"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/toolbar"
+            tools:ignore="MissingConstraints"
+            android:fontFamily="arial"
+            android:textSize="10sp"
+            android:textAlignment="center"/>
+
+        <TextView
+            android:id="@+id/indicator_"
+            android:layout_width="163dp"
+            android:layout_height="38dp"
+            android:layout_marginStart="144dp"
+            android:layout_marginTop="16dp"
+            android:background="@color/pastel_yellow"
+            app:layout_constraintStart_toEndOf="@+id/headline"
+            app:layout_constraintTop_toBottomOf="@+id/child_scroll2" />
+
+
+        <EditText
+            android:id="@+id/body_text"
+            android:layout_width="382dp"
+            android:layout_height="158dp"
+            android:layout_marginTop="20dp"
+            android:background="@color/pastel_yellow"
+            android:fontFamily="arial"
+            android:textSize="15sp"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/child_scroll4" />
+
+
+        <Button
+            android:id="@+id/btnRecomendar"
+            android:layout_width="162dp"
+            android:layout_height="56dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/pastel_blue"
+            android:text="Recomendar"
+            android:textColor="@color/blanco"
+            android:textSize="17sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/body_text" />
+
+        <Button
+            android:id="@+id/btnback"
+            android:layout_width="162dp"
+            android:layout_height="56dp"
+            android:layout_marginStart="216dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/pastel_blue"
+            android:text="Terminar"
+            android:textColor="@color/blanco"
+            android:textSize="18sp"
+            android:enabled="false"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/body_text" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</ScrollView>

@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/icon_login"
+    android:orientation="vertical"
+    tools:context=".RegistroSolicitantes"
+    >
+    <android.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="82dp"
+        android:background="@color/colorPrimary"
+        android:elevation="@dimen/cardview_default_elevation"
+        android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar"
+        android:title="Solicitante de Apoyo "
+        android:titleTextColor="@color/blanco"
+        />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/textViewRegistroUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Registro"
+        android:textColor="@color/verde"
+        android:textSize="25sp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="613dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+            <EditText
+                android:id="@+id/edtUserId"
+                android:layout_width="match_parent"
+                android:layout_height="41dp"
+                android:layout_marginLeft="15dp"
+                android:layout_marginRight="15dp"
+
+
+                android:layout_marginBottom="15dp"
+                android:layout_weight="1"
+                android:background="@drawable/edt_style"
+                android:drawablePadding="10dp"
+                android:ems="10"
+
+                android:hint="@string/ID_Usuario"
+                android:inputType="text"
+                android:minHeight="48dp" />
+
+            <EditText
+                android:id="@+id/edtNombre"
+                android:layout_width="match_parent"
+                android:layout_height="41dp"
+                android:layout_marginLeft="15dp"
+                android:layout_marginRight="15dp"
+
+
+                android:layout_marginBottom="15dp"
+                android:layout_weight="1"
+                android:background="@drawable/edt_style"
+                android:drawablePadding="10dp"
+                android:ems="10"
+
+                android:hint="@string/NombreCompleto"
+                android:inputType="text"
+                android:minHeight="48dp" />
+
+            <EditText
+                android:id="@+id/edtCorreo"
+                android:layout_width="match_parent"
+                android:layout_height="41dp"
+                android:layout_marginLeft="15dp"
+                android:layout_marginRight="15dp"
+
+
+                android:layout_marginBottom="15dp"
+                android:layout_weight="1"
+                android:background="@drawable/edt_style"
+                android:drawablePadding="10dp"
+                android:ems="10"
+
+                android:hint="Correo"
+                android:inputType="text"
+                android:minHeight="48dp" />
+
+            <EditText
+                android:id="@+id/edtPassword"
+                android:layout_width="match_parent"
+                android:layout_height="41dp"
+                android:layout_marginLeft="15dp"
+                android:layout_marginRight="15dp"
+
+
+                android:layout_marginBottom="15dp"
+                android:layout_weight="1"
+                android:background="@drawable/edt_style"
+                android:drawablePadding="10dp"
+                android:ems="10"
+
+                android:hint="@string/Contraseña"
+                android:inputType="textPassword"
+                android:minHeight="48dp" />
+
+            <EditText
+                android:id="@+id/edtTelefono"
+                android:layout_width="match_parent"
+                android:layout_height="41dp"
+                android:layout_marginLeft="15dp"
+                android:layout_marginRight="15dp"
+                android:layout_marginBottom="15dp"
+                android:layout_weight="1"
+                android:background="@drawable/edt_style"
+                android:drawablePadding="10dp"
+                android:ems="10"
+                android:hint="Teléfono"
+                android:inputType="number"
+                android:minHeight="48dp" />
+            <EditText
+                android:id="@+id/edtEdad"
+                android:layout_width="match_parent"
+                android:layout_height="41dp"
+                android:layout_marginLeft="15dp"
+                android:layout_marginRight="15dp"
+                android:layout_marginBottom="15dp"
+                android:layout_weight="1"
+                android:background="@drawable/edt_style"
+                android:drawablePadding="10dp"
+                android:ems="10"
+                android:hint="Edad"
+                android:inputType="number"
+                android:minHeight="48dp" />
+            <TextView
+                android:id="@+id/txtGenero"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Género:"
+                android:textColor="@color/verde"
+                android:textSize="25sp"/>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:layout_marginBottom="15dp">
+
+                <CheckBox
+                    android:id="@+id/btnMasculino"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/colorPrimary"
+                    android:onClick="onClick"
+                    android:text="Masculino"
+                    android:textColor="@color/blanco"
+                    android:textSize="18sp" />
+
+                <CheckBox
+                    android:id="@+id/btnFemenino"
+                    android:layout_width="143dp"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/colorPrimary"
+                    android:onClick="onClick"
+                    android:text="Femenino"
+                    android:textColor="@color/blanco"
+                    android:textSize="18sp" />
+
+                <CheckBox
+                    android:id="@+id/btnOmitir"
+                    android:layout_width="135dp"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/colorPrimary"
+                    android:onClick="onClick"
+                    android:text="Omitir"
+                    android:textColor="@color/blanco"
+                    android:textSize="18sp" />
+
+            </LinearLayout>
+            <TextView
+                android:id="@+id/txtSospecha"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="¿ Sospechas o Tienes Alguna enfermedad ? "
+                android:textColor="@color/verde"
+                android:textSize="15sp"/>
+
+            <Spinner
+                android:id="@+id/spinner_Enfermedad"
+                android:layout_width="261dp"
+                android:layout_height="61dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="40dp"
+                android:layout_weight="1"
+                android:background="@drawable/edt_style"
+                android:drawablePadding="10dp"
+                android:ems="10"
+                android:gravity="center"
+                android:minHeight="48dp"
+                android:textSize="10sp"></Spinner>
+
+            <Button
+                android:id="@+id/btnRegistrar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginLeft="100dp"
+
+                android:layout_marginRight="100dp"
+                android:layout_marginBottom="25dp"
+                android:backgroundTint="@color/colorPrimary"
+
+                android:onClick="Register"
+                android:text="Registrar"
+                android:textColor="@color/blanco"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btnRegresar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginLeft="100dp"
+
+                android:layout_marginRight="100dp"
+                android:layout_marginBottom="25dp"
+                android:backgroundTint="@color/colorPrimary"
+                android:onClick="cancelar"
+                android:text="Cancelar"
+                android:textColor="@color/blanco"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</LinearLayout>

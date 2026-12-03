@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/icon_login"
+    tools:context=".MainActivity">
+
+
+    <ImageView
+        android:id="@+id/imageViewRegistro"
+        android:layout_width="384dp"
+        android:layout_height="350dp"
+        android:layout_marginLeft="15dp"
+        android:layout_marginRight="15dp"
+        android:background="@drawable/img" />
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/textViewRegistroUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="50dp"
+        android:text="Recuperar Contraseña"
+        android:textColor="@color/verde"
+        android:textSize="25sp" />
+
+
+    <EditText
+        android:id="@+id/txtUsuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="15dp"
+        android:layout_marginRight="15dp"
+
+
+        android:layout_marginBottom="50dp"
+
+        android:background="@drawable/edt_style"
+        android:drawablePadding="10dp"
+        android:ems="10"
+
+
+        android:hint="Correo"
+        android:inputType="textPersonName"
+        android:minHeight="48dp" />
+
+
+    <Button
+        android:id="@+id/buttonRecuperar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginLeft="100dp"
+
+        android:layout_marginRight="100dp"
+        android:layout_marginBottom="25dp"
+        android:backgroundTint="@color/colorPrimary"
+
+        android:onClick="EnviarPassword"
+        android:text="Recuperar"
+        android:textColor="@color/blanco"
+
+
+        android:textSize="18sp" />
+    <Button
+        android:id="@+id/buttonCancelar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginLeft="100dp"
+
+        android:layout_marginRight="100dp"
+        android:layout_marginBottom="25dp"
+        android:backgroundTint="@color/colorPrimary"
+
+        android:onClick="Regresar"
+        android:text="Cancelar"
+        android:textColor="@color/blanco"
+
+
+        android:textSize="18sp" />
+
+
+</LinearLayout>
